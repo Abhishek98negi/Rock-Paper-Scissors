@@ -230,3 +230,7 @@ runs
 
 # model folder
 models
+
+# gradio folder
+.gradio
+*.pem
