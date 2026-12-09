@@ -2,7 +2,7 @@
 
 An end-to-end Deep Learning project that classifies hand gesture images into three categories: **Rock, Paper, and Scissors** using Convolutional Neural Networks (CNNs) and Transfer Learning.
 
-The project explores custom CNN architecture development, transfer learning with EfficientNet-B0, model evaluation, experiment tracking using TensorBoard, and model deployment through an interactive image prediction interface.
+The project explores custom CNN architecture development, transfer learning with EfficientNet-B0,B2, model evaluation, experiment tracking using TensorBoard, and model deployment through an interactive image prediction interface.
 
 ## 🚀 Project Overview
 
@@ -64,7 +64,7 @@ Rock-Paper-Scissors/
 | Notebook | Description |
 |---|---|
 | `rock_paper_scissors_1.ipynb` | Initial model development and image classification |
-| `transfer_learning_3.ipynb` | Transfer learning using EfficientNet-B0 |
+| `transfer_learning_3.ipynb` | Transfer learning using EfficientNet-B0,B2 |
 | `experiment_tracking_4.ipynb` | Model experiment tracking using TensorBoard |
 | `going_modular_2.ipynb` | Modular model development |
 | `model_deployment_5.ipynb` | Model deployment and image prediction |
@@ -129,9 +129,9 @@ The network uses:
 - Max pooling for spatial dimensionality reduction.
 - Fully connected layers for classification.
 
-### 2. EfficientNet-B0 (Transfer Learning)
+### 2. EfficientNet-B2 (Transfer Learning)
 
-EfficientNet-B0 is a pretrained convolutional neural network used for transfer learning.
+EfficientNet-B2 is a pretrained convolutional neural network used for transfer learning.
 
 The approach involves:
 
@@ -244,3 +244,9 @@ Through this project, I gained practical experience in:
 - Experiment tracking using TensorBoard.
 - Modular code development.
 - Deploying image classification models.
+
+
+### Screenshots
+
+![alt text](image.png)
+![alt text](image-1.png)
