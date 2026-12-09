@@ -244,3 +244,9 @@ Through this project, I gained practical experience in:
 - Experiment tracking using TensorBoard.
 - Modular code development.
 - Deploying image classification models.
+
+
+### Screenshots
+
+![alt text](image.png)
+![alt text](image-1.png)
