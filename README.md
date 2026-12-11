@@ -1,4 +1,4 @@
-# ✊ Rock-Paper-Scissors Image Classification using PyTorch
+# ✊🤚✌️ Rock-Paper-Scissors Image Classification using PyTorch
 
 An end-to-end Deep Learning project that classifies hand gesture images into three categories: **Rock, Paper, and Scissors** using Convolutional Neural Networks (CNNs) and Transfer Learning.
 
@@ -207,7 +207,7 @@ pip install -r requirements.txt
 ### 5. Launch Jupyter Notebook
 
 ```bash
-jupyter notebook
+jupyter model_deployment_5.ipynb
 ```
 
 Open the notebooks to explore dataset preparation, model development, training, evaluation, and deployment.
